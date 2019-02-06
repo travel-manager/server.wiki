@@ -1,4 +1,4 @@
-Welcome to the server wiki for the travel manager wiki!
+### Welcome to the server wiki for the travel manager wiki!
 
 This wiki is used as explanation for the features that the travel manager web app will include. On the right sidebar you will see the goal that we will work towards, and our test goals which we have to complete.
 
