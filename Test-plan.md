@@ -1,5 +1,5 @@
 Id|Description|Pre-condition|TestSteps|TestData|Exeptedresult|Result
---|-----------|-------------|---------|--------|-------------|------
+---|-----------|-------------|---------|--------|-------------|------
 TC-1|(Description issue(Login))|(Issue)|The user uses the right parameters|(Self generated test data)|Successfull result||
 TC-2|(Description issue(Login))|(Issue)|The user uses the wrong parameters|(Self generated test data)|Failed result|
 TC-3|(Description issue(REST Call))|(Issue)|System||(Self generated test data)|
