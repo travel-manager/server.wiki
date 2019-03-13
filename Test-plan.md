@@ -1,5 +1,5 @@
-Id|Description|Pre-condition|Test steps|Test Data|Exepted result|Result
---|---|----|---|---|---|----|---
+Id|Description|Pre-condition|TestSteps|TestData|Exeptedresult|Result
+--|-----------|-------------|---------|--------|-------------|------
 TC-1|(Description issue(Login))||||||
 
 
