@@ -1,1 +1,5 @@
-<PLACE THE EXPLANATION OF ALL TESTS HERE>
+Id|Description|Pre-condition|Test steps|Test Data|Exepted result|Result
+--|---|----|---|---|---|----|---
+TC-1|(Description issue(Login))|
+
+
